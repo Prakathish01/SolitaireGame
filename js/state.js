@@ -1,0 +1,18 @@
+export const state = {
+  stock: [],
+  waste: [],
+  foundations: [[],[],[],[]],
+  tableau: [[],[],[],[],[],[],[]],
+  score: 0,
+  moves: 0,
+  turnMode: 1,
+  timerSec: 0,
+  timerId: null,
+  gameWon: false,
+  history: [],
+  musicOn: false,
+  audioCtx: null,
+  musicAudio: null,
+  musicNodes: [],
+  DR: null,
+};

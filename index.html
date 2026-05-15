@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Fire &amp; Blood — Solitaire</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="fire-bg"></div>
+<canvas id="fw-cv"></canvas>
+
+<!-- WIN OVERLAY -->
+<div id="win-ov">
+  <div class="win-t">⚔️ VICTORY! ⚔️</div>
+  <div class="win-s">"Fire and Blood — the Iron Throne is yours."</div>
+  <div class="win-stats">
+    <div class="wstat"><div class="wstat-l">Score</div><div class="wstat-v" id="ws-sc">0</div></div>
+    <div class="wstat"><div class="wstat-l">Time</div><div class="wstat-v" id="ws-tm">0:00</div></div>
+    <div class="wstat"><div class="wstat-l">Moves</div><div class="wstat-v" id="ws-mv">0</div></div>
+  </div>
+  <button class="btn" style="font-size:.95rem;padding:11px 28px;" onclick="newGame()">⚔ Play Again</button>
+</div>
+
+<!-- HEADER -->
+<div id="hdr">
+  <div class="title">🔥 Fire &amp; Blood Solitaire</div>
+  <div class="hctrls">
+    <div class="hud"><div class="hud-l">Score</div><div class="hud-v" id="h-sc">0</div></div>
+    <div class="hud"><div class="hud-l">Time</div><div class="hud-v" id="h-tm">0:00</div></div>
+    <div class="hud"><div class="hud-l">Moves</div><div class="hud-v" id="h-mv">0</div></div>
+    <div class="tgrp">
+      <button class="tbtn on" id="t1btn" onclick="setTurn(1)">T1</button>
+      <button class="tbtn"    id="t3btn" onclick="setTurn(3)">T3</button>
+    </div>
+    <button class="btn" onclick="undo()">↩ Undo</button>
+    <button class="btn" id="mbtn" onclick="toggleMusic()">🎵 Music</button>
+    <button class="btn" onclick="newGame()">⚔ New</button>
+  </div>
+</div>
+
+<!-- GAME -->
+<div id="game">
+  <div id="top-row">
+    <div class="sw-area">
+      <div id="sw-stock" style="position:relative;width:var(--cw);height:var(--ch);flex-shrink:0;"></div>
+      <div id="sw-waste" style="position:relative;height:var(--ch);min-width:var(--cw);flex-shrink:0;"></div>
+    </div>
+    <div class="spacer"></div>
+    <div class="fnd-area" id="fnd-row"></div>
+  </div>
+  <div id="tab-row"></div>
+</div>
+
+<div id="msg"></div>
+<div id="ghost"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
